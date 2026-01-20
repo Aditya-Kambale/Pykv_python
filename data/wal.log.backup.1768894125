@@ -1,0 +1,4 @@
+{"timestamp": 1768892636.5351918, "action": "SET", "key": "string", "value": "string", "ttl": null}
+{"timestamp": 1768894016.9448972, "action": "SET", "key": "Aditya", "value": "Hi from aditya", "ttl": null}
+{"timestamp": 1768894055.3183389, "action": "DEL", "key": "Aditya", "value": null, "ttl": null}
+{"timestamp": 1768894097.0945685, "action": "SET", "key": "Aditya", "value": "hi from Aditya", "ttl": null}
